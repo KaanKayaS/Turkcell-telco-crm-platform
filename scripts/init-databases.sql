@@ -1,0 +1,9 @@
+CREATE DATABASE customer_db;
+CREATE DATABASE subscription_db;
+CREATE DATABASE order_db;
+CREATE DATABASE product_catalog_db;
+CREATE DATABASE usage_db;
+CREATE DATABASE billing_db;
+CREATE DATABASE payment_db;
+CREATE DATABASE notification_db;
+CREATE DATABASE ticket_db;
